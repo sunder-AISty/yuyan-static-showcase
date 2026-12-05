@@ -4,7 +4,7 @@
     "kind": "video",
     "title": "Otay Mountain｜夜间明火延时 · HPWREN",
     "sourceFilename": "border.mp4",
-    "original": "assets/exhibition/tower-fixed-border/original.mp4",
+    "original": "https://sunder-aisty.github.io/yuyan-static-showcase/assets/exhibition/tower-fixed-border/original.mp4",
     "thumbnail": "assets/exhibition/tower-fixed-border/thumbnail.jpg"
   },
   {
@@ -12,7 +12,7 @@
     "kind": "video",
     "title": "Los Pinos｜白天烟柱延时 · HPWREN",
     "sourceFilename": "valley.mp4",
-    "original": "assets/exhibition/tower-fixed-valley/original.mp4",
+    "original": "https://sunder-aisty.github.io/yuyan-static-showcase/assets/exhibition/tower-fixed-valley/original.mp4",
     "thumbnail": "assets/exhibition/tower-fixed-valley/thumbnail.jpg"
   },
   {
@@ -180,7 +180,7 @@
     "kind": "video",
     "title": "岸边垂钓_15秒_无字幕无声去水印",
     "sourceFilename": "岸边垂钓_15秒_无字幕无声去水印.mp4",
-    "original": "assets/exhibition/fishery-001/original.mp4",
+    "original": "https://sunder-aisty.github.io/yuyan-static-showcase/assets/exhibition/fishery-001/original.mp4",
     "thumbnail": "assets/exhibition/fishery-001/thumbnail.jpg"
   },
   {

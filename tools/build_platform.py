@@ -42,6 +42,7 @@ def main():
                     assert value in videos
                     item[key] = VIDEO_BASE + value
     files['static-data.js'] = ('window.YUYAN_STATIC = ' + json.dumps(data, ensure_ascii=False) + ';').encode('utf-8')
+    files['assets/examples.json'] = json.dumps(data['examples'], ensure_ascii=False, indent=2).encode('utf-8')
     page = files['index.html'].decode('utf-8-sig')
     for name in converted:
         page = page.replace(name, name[:-4]+'.html')
