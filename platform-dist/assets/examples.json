@@ -1,0 +1,226 @@
+[
+  {
+    "scene": "tower",
+    "kind": "video",
+    "title": "Otay Mountain｜夜间明火延时 · HPWREN",
+    "sourceFilename": "border.mp4",
+    "original": "assets/exhibition/tower-fixed-border/original.mp4",
+    "thumbnail": "assets/exhibition/tower-fixed-border/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "video",
+    "title": "Los Pinos｜白天烟柱延时 · HPWREN",
+    "sourceFilename": "valley.mp4",
+    "original": "assets/exhibition/tower-fixed-valley/original.mp4",
+    "thumbnail": "assets/exhibition/tower-fixed-valley/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Otay Mountain｜夜间明火 1 · HPWREN",
+    "sourceFilename": "border-1.jpg",
+    "original": "assets/exhibition/tower-fixed-border-1/original.jpg",
+    "thumbnail": "assets/exhibition/tower-fixed-border-1/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Otay Mountain｜夜间明火 2 · HPWREN",
+    "sourceFilename": "border-2.jpg",
+    "original": "assets/exhibition/tower-fixed-border-2/original.jpg",
+    "thumbnail": "assets/exhibition/tower-fixed-border-2/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Los Pinos｜白天烟柱 · HPWREN",
+    "sourceFilename": "valley-1.jpg",
+    "original": "assets/exhibition/tower-fixed-valley-1/original.jpg",
+    "thumbnail": "assets/exhibition/tower-fixed-valley-1/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "野外火线｜明火与过火区域",
+    "sourceFilename": "tower-photo-01.jpg",
+    "original": "assets/exhibition/tower-upload-01/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-01/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Sky Oaks｜南向烟柱 · HPWREN",
+    "sourceFilename": "tower-photo-02.jpg",
+    "original": "assets/exhibition/tower-upload-02/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-02/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "High Point｜北向远处烟雾 · HPWREN",
+    "sourceFilename": "tower-photo-03.jpg",
+    "original": "assets/exhibition/tower-upload-03/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-03/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Mt. San Miguel｜北向烟柱 · HPWREN",
+    "sourceFilename": "tower-photo-04.jpg",
+    "original": "assets/exhibition/tower-upload-04/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-04/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Lyons Peak｜北向山间烟雾 · HPWREN",
+    "sourceFilename": "tower-photo-05.jpg",
+    "original": "assets/exhibition/tower-upload-05/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-05/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Lyons Peak｜北向远处烟雾 · HPWREN",
+    "sourceFilename": "tower-photo-06.jpg",
+    "original": "assets/exhibition/tower-upload-06/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-06/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Mt. San Miguel｜东向烟柱 · HPWREN",
+    "sourceFilename": "tower-photo-07.jpg",
+    "original": "assets/exhibition/tower-upload-07/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-07/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "High Point｜东向远处烟雾 · HPWREN",
+    "sourceFilename": "tower-photo-08.jpg",
+    "original": "assets/exhibition/tower-upload-08/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-08/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Mt. Woodson｜北向烟雾 · HPWREN",
+    "sourceFilename": "tower-photo-09.jpg",
+    "original": "assets/exhibition/tower-upload-09/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-09/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Toro Peak｜西向烟柱 · HPWREN",
+    "sourceFilename": "tower-photo-10.jpg",
+    "original": "assets/exhibition/tower-upload-10/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-10/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "野外火线｜近处明火与浓烟",
+    "sourceFilename": "tower-photo-11.jpg",
+    "original": "assets/exhibition/tower-upload-11/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-11/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "野外火线｜明火与黑烟 1",
+    "sourceFilename": "tower-photo-12.jpg",
+    "original": "assets/exhibition/tower-upload-12/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-12/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "野外火线｜明火与黑烟 2",
+    "sourceFilename": "tower-photo-13.jpg",
+    "original": "assets/exhibition/tower-upload-13/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-13/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "野外火线｜多处明火",
+    "sourceFilename": "tower-photo-14.jpg",
+    "original": "assets/exhibition/tower-upload-14/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-14/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Santiago Peak｜西向夜景与灯光 · HPWREN",
+    "sourceFilename": "tower-photo-15.jpg",
+    "original": "assets/exhibition/tower-upload-15/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-15/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Red Mountain｜西向烟柱 · HPWREN",
+    "sourceFilename": "tower-photo-16.jpg",
+    "original": "assets/exhibition/tower-upload-16/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-16/thumbnail.jpg"
+  },
+  {
+    "scene": "tower",
+    "kind": "image",
+    "title": "Mt. Wilson Observatory｜东向烟柱 · HPWREN",
+    "sourceFilename": "tower-photo-17.jpg",
+    "original": "assets/exhibition/tower-upload-17/original.jpg",
+    "thumbnail": "assets/exhibition/tower-upload-17/thumbnail.jpg"
+  },
+  {
+    "scene": "fishery",
+    "kind": "video",
+    "title": "岸边垂钓_15秒_无字幕无声去水印",
+    "sourceFilename": "岸边垂钓_15秒_无字幕无声去水印.mp4",
+    "original": "assets/exhibition/fishery-001/original.mp4",
+    "thumbnail": "assets/exhibition/fishery-001/thumbnail.jpg"
+  },
+  {
+    "scene": "fishery",
+    "kind": "image",
+    "title": "岸塘监控｜多人垂钓",
+    "sourceFilename": "shore-fishing-01.jpg",
+    "original": "assets/exhibition/fishery-phone-01/original.jpg",
+    "thumbnail": "assets/exhibition/fishery-phone-01/thumbnail.jpg"
+  },
+  {
+    "scene": "fishery",
+    "kind": "image",
+    "title": "河道远景｜岸边垂钓",
+    "sourceFilename": "shore-fishing-02.jpg",
+    "original": "assets/exhibition/fishery-phone-02/original.jpg",
+    "thumbnail": "assets/exhibition/fishery-phone-02/thumbnail.jpg"
+  },
+  {
+    "scene": "fishery",
+    "kind": "image",
+    "title": "河岸场景｜四人垂钓",
+    "sourceFilename": "shore-fishing-03.jpg",
+    "original": "assets/exhibition/fishery-phone-03/original.jpg",
+    "thumbnail": "assets/exhibition/fishery-phone-03/thumbnail.jpg"
+  },
+  {
+    "scene": "fishery",
+    "kind": "image",
+    "title": "石滩场景｜两人垂钓",
+    "sourceFilename": "shore-fishing-04.jpg",
+    "original": "assets/exhibition/fishery-phone-04/original.jpg",
+    "thumbnail": "assets/exhibition/fishery-phone-04/thumbnail.jpg"
+  },
+  {
+    "scene": "fishery",
+    "kind": "image",
+    "title": "草岸场景｜单人垂钓",
+    "sourceFilename": "shore-fishing-05.jpg",
+    "original": "assets/exhibition/fishery-phone-05/original.jpg",
+    "thumbnail": "assets/exhibition/fishery-phone-05/thumbnail.jpg"
+  }
+]
