@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b121e" />
+    <meta name="description" content="高塔烟火与岸边垂钓图片、视频识别工作台" />
+    <title>域眼 · 智能视觉工作台</title>
+    <link rel="stylesheet" href="styles.css?v=workbench-layout" />
+    <script src="static-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell bar-inner">
+        <a class="brand" href="#tower" aria-label="域眼首页"
+          ><span class="brand-mark" aria-hidden="true"><i></i></span
+          ><span><strong>域眼</strong><small>智能视觉工作台 · 静态展示</small></span></a
+        >
+        <span id="service-state" class="service-state"
+          ><i></i>静态历史成果 · 无实时推理</span
+        >
+      </div>
+    </header>
+    <main id="top" class="shell">
+      <nav class="page-nav" aria-label="主导航">
+        <a
+          class="page-card tower-card"
+          href="#tower"
+          data-page="tower"
+          aria-current="page"
+        >
+          <span class="page-symbol" aria-hidden="true">⌁</span>
+          <span
+            ><strong>高塔烟火</strong><small>明火、烟雾与过火区域</small></span
+          >
+        </a>
+        <a class="page-card fishery-card" href="#fishery" data-page="fishery">
+          <span class="page-symbol" aria-hidden="true">≋</span>
+          <span><strong>渔政垂钓</strong><small>岸边人员与鱼竿</small></span>
+        </a>
+        <a class="page-card history-card" href="#history" data-page="history">
+          <span class="page-symbol" aria-hidden="true">◷</span>
+          <span
+            ><strong>历史识别</strong><small>查看原素材与识别结果</small></span
+          >
+        </a>
+      </nav>
+      <div id="workspace-page">
+        <section id="workspace" class="section" aria-labelledby="work-title">
+          <div class="section-head">
+            <div>
+              <h1 id="work-title">高塔烟火</h1>
+              <p id="work-description">识别明火、烟雾与过火区域</p>
+            </div>
+            <span class="live-tag" id="model-pill">高塔烟火</span>
+          </div>
+          <div class="workspace-grid">
+            <aside class="panel controls" aria-label="展示说明">
+<h3>项目成果展示</h3><p>选择下方素材，查看原始画面或包内保存的历史识别结果。</p>
+<p>本版不连接推理服务器，不上传文件，不执行新的识别。</p>
+<p>历史结果来自原项目包，未重新运行或独立复核。没有保存结果的素材仅展示原始画面。</p>
+<a class="download" href="#history">查看全部历史结果</a>
+<p id="task-message" class="task-message" role="status"></p></aside>
+
+            <section class="panel results" aria-labelledby="result-title">
+              <div class="result-header">
+                <div>
+                  <h3 id="result-title">识别结果</h3>
+                  <p id="result-subtitle">选择下方素材查看原图与历史结果</p>
+                </div>
+                <div class="segmented" role="group" aria-label="结果预览模式">
+                  <button
+                    id="show-original"
+                    type="button"
+                    aria-pressed="true"
+                    disabled
+                  >
+                    原始画面</button
+                  ><button id="show-result" type="button" aria-pressed="false">
+                    识别结果
+                  </button>
+                </div>
+              </div>
+              <div id="viewer" class="viewer">
+                <div id="empty-view" class="empty-view">
+                  <span class="view-symbol" aria-hidden="true"><i></i></span
+                  ><strong>等待素材</strong
+                  ><span>选取素材后，即可预览原始画面</span>
+                </div>
+                <div id="media-view" class="media-view" hidden>
+                  <img id="preview-image" alt="待识别或带框图片" hidden /><video
+                    id="preview-video"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    hidden
+                  ></video>
+                </div>
+              </div>
+              <p id="result-note" class="task-message" role="status"></p>
+              <div id="result-footer" class="result-footer">
+                <div id="metadata" class="metadata">
+                  <span>静态素材与历史识别结果</span>
+                </div>
+                <a id="download-result" class="download" download hidden
+                  >下载结果</a
+                >
+              </div>
+              <div id="events" class="events" hidden>
+                <h4>检出时间点</h4>
+                <div id="event-list"></div>
+              </div>
+            </section>
+            <section id="examples" class="panel examples" aria-labelledby="example-title">
+              <div class="section-head">
+                <div>
+                  <h2 id="example-title">演示数据</h2>
+                  <p>优先展示已有历史结果；其余素材仅供原始画面浏览。</p>
+                </div>
+              </div>
+              <div id="example-list" class="example-list"></div>
+              <div class="example-footer">
+                <span id="example-count" role="status"></span>
+                <button id="more-examples" type="button" hidden>加载更多</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </div>
+      <section
+        id="history-page"
+        class="section history-page"
+        aria-labelledby="history-title"
+        hidden
+      >
+        <div class="section-head">
+          <div>
+            <h1 id="history-title">历史识别</h1>
+            <p>原项目包内保存的只读快照，不代表本次在线计算。</p>
+          </div>
+          <div class="history-actions"><span>只读历史快照</span></div>
+        </div>
+        <p id="history-status" class="task-message" role="status"></p>
+        
+        <div id="history-list" class="history-list"></div>
+        
+      </section>
+      <footer>域眼 · 高塔烟火与渔政视觉识别 · 静态展示版<br>
+历史计数仅反映原记录；视频跨帧累计框数不等于独立人数或目标数。<br>
+部分高塔演示素材来源：UC San Diego HPWREN FIgLib，CC BY-NC 4.0。
+<a href="assets/tower-fixed-sources.txt">高塔素材来源</a> · <a href="assets/fishery-fixed-source.txt">渔政素材来源</a></footer>
+    </main>
+  </body>
+</html>
